@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 40" role="img" aria-hidden="true">
+  <!-- Ornement artistique Côte d'Ivoire : Orange (#F77F00), Blanc (#FFFFFF), Vert (#009E60) -->
+  <line x1="12" y1="18" x2="88" y2="18" stroke="#F77F00" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="28" y1="24" x2="82" y2="24" stroke="#009E60" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="152" y1="18" x2="228" y2="18" stroke="#009E60" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="158" y1="24" x2="212" y2="24" stroke="#F77F00" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Losange Kita tricolore central -->
+  <polygon points="120,2 142,20 120,38 98,20" fill="#FFFFFF" stroke="#F77F00" stroke-width="2.2"/>
+  <polygon points="120,8 134,20 120,32 106,20" fill="#009E60"/>
+  <!-- Silhouette stylisée d'éléphant blanc (symbole de la Côte d'Ivoire) -->
+  <path d="M113 23 v-3.5 c0-2.6 2.2-4.4 5.2-4.4 h3.5 c2.2 0 4 1.5 4 3.6 c0 1.2-.4 2.1-.4 3.1 c0 .9.6 1.5 1.2 1.5 c.5 0 .9-.3.9-.8 h1.3 c0 1.3-1 2.2-2.3 2.2 c-1.6 0-2.6-1-2.6-2.7 v-.9 h-1.8 v3.5 h-2.2 v-2.8 h-2.9 v2.8 h-2.2 v-2.8 h-1.7 z" fill="#FFFFFF"/>
+  <!-- Motifs géométriques latéraux tricolores -->
+  <polygon points="90,14 96,20 90,26 84,20" fill="#F77F00"/>
+  <polygon points="150,14 156,20 150,26 144,20" fill="#009E60"/>
+</svg>

@@ -1,8 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 28">
-  <!-- Frise géométrique d'inspiration africaine (création originale) -->
-  <rect width="56" height="28" fill="#0C2B20"/>
-  <path d="M0 28 L14 14 L28 28 Z M28 28 L42 14 L56 28 Z" fill="#123D2E"/>
-  <path d="M14 14 L21 7 L28 14 L21 21 Z M42 14 L49 7 L56 14 L49 21 Z" fill="#B08433"/>
-  <path d="M0 0 H56 V3 H0 Z M0 25 H56 V28 H0 Z" fill="#D9B56E"/>
-  <circle cx="7" cy="10" r="1.6" fill="#D9B56E"/><circle cx="35" cy="10" r="1.6" fill="#D9B56E"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 24">
+  <!-- Frise géométrique artistique aux 3 couleurs UNIQUEMENT du drapeau de la Côte d'Ivoire : Orange (#F77F00), Blanc (#FFFFFF), Vert (#009E60) -->
+  <rect width="120" height="24" fill="#FFFFFF"/>
+  <!-- Liserés tricolores haut et bas -->
+  <rect y="0" width="120" height="3" fill="#F77F00"/>
+  <rect y="21" width="120" height="3" fill="#009E60"/>
+  <!-- Bloc 1 : Orange + losange blanc & vert -->
+  <rect x="0" y="4" width="40" height="16" fill="#F77F00"/>
+  <polygon points="20,5 32,12 20,19 8,12" fill="#FFFFFF"/>
+  <polygon points="20,8 26,12 20,16 14,12" fill="#009E60"/>
+  <!-- Bloc 2 : Blanc + chevrons orange et vert -->
+  <rect x="40" y="4" width="40" height="16" fill="#FFFFFF"/>
+  <polygon points="44,19 54,5 64,19 59,19 54,11 49,19" fill="#F77F00"/>
+  <polygon points="56,19 66,5 76,19 71,19 66,11 61,19" fill="#009E60"/>
+  <!-- Bloc 3 : Vert + losange blanc & orange -->
+  <rect x="80" y="4" width="40" height="16" fill="#009E60"/>
+  <polygon points="100,5 112,12 100,19 88,12" fill="#FFFFFF"/>
+  <polygon points="100,8 106,12 100,16 94,12" fill="#F77F00"/>
 </svg>

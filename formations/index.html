@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon-16.png" type="image/png" sizes="16x16">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="manifest" href="../assets/site.webmanifest">
-<meta name="theme-color" content="#0E4D38">
+<meta name="theme-color" content="#225939">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:title" content="Formations — BMT Green Academy">
 <meta property="og:description" content="9 pôles de formations certifiantes AATHCI : thérapies naturelles, psychologie, coaching, éducation, environnement, langues, éthique, sport et leadership.">
@@ -62,6 +62,7 @@
         <a href="../formations/index.html" class="active">Formations</a>
         <div class="nav-dropdown-panel">
           <a href="../formations/index.html">Toutes les formations</a>
+          <a href="catalogue.html">Catalogue par catégorie</a>
           <a href="../formations/trouve-ta-formation.html">Trouve ta formation</a>
           <a href="../formations/mon-badge.html">Mon badge Alumni</a>
           <a href="../formations/parcours-etudiant.html">Parcours étudiant</a>
@@ -96,7 +97,7 @@
     </ul>
     <button id="lang-toggle" type="button" class="btn btn-outline-dark btn-sm lang-toggle" aria-label="Switch to English">EN</button>
     <button type="button" class="search-toggle" aria-label="Rechercher sur le site (Ctrl+K)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="label">Rechercher</span><kbd>Ctrl K</kbd></button>
-    <div class="nav-cta"><a href="../index.html#candidater" class="btn btn-primary btn-sm">Candidater</a></div>
+    <div class="nav-cta"><a href="../index.html#candidater" class="btn btn-forest btn-sm">Candidater &rsaquo;</a></div>
     <button class="burger" type="button" aria-controls="nav-links" aria-label="Ouvrir le menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -117,9 +118,27 @@
     <h1>Développez vos compétences avec des formations <em>innovantes et certifiantes</em>.</h1>
     <p class="lead" data-fr="9 pôles, des dizaines de disciplines, un modèle 100% en ligne avec certification officielle accréditée par l'AATHCI." data-en="9 hubs, dozens of disciplines, a fully online model with official AATHCI-accredited certification.">9 pôles, des dizaines de disciplines, un modèle 100% en ligne avec certification officielle accréditée par l'AATHCI.</p>
     <div class="hero-actions">
-      <a href="parcours-etudiant.html" class="btn btn-primary" data-fr="Voir le parcours étudiant" data-en="See the student journey">Voir le parcours étudiant</a>
-      <a href="glossaire.html" class="btn btn-outline" data-fr="Glossaire des matières" data-en="Subject glossary">Glossaire des matières</a>
-      <a href="https://wa.me/2250101736812?text=Bonjour%20%C3%A9quipe%20BMT%20Green%20Academy%2C%20je%20m%27int%C3%A9resse%20aux%20formations." class="btn btn-outline" data-fr="Nous écrire" data-en="Message us">Nous écrire</a>
+      <a href="catalogue.html" class="btn-kita btn-kita--compact"><span class="btn-kita-inner"><span data-fr="Voir toutes les formations" data-en="See all programmes">Voir toutes les formations</span> &rsaquo;</span></a>
+      <a href="parcours-etudiant.html" class="btn btn-outline" data-fr="Voir le parcours étudiant" data-en="See the student journey">Parcours étudiant</a>
+      <a href="glossaire.html" class="btn btn-outline" data-fr="Glossaire des matières" data-en="Subject glossary">Glossaire</a>
+    </div>
+  </div>
+</section>
+<div class="kita-ribbon" aria-hidden="true"></div>
+
+<div class="ins-band-title">
+  <h2 id="poles-categories-title">Parcourir par catégorie</h2>
+</div>
+<section class="bg-surface section-compact" aria-labelledby="poles-categories-title">
+  <div class="wrap">
+    <div class="cat-tiles-grid">
+      <a class="cat-tile" href="catalogue.html?cat=arts-therapies"><img src="../assets/img/cours/musicotherapie.jpg" alt="" width="400" height="400" loading="lazy"><span class="cat-tile-ribbon">Arts-thérapies</span></a>
+      <a class="cat-tile" href="catalogue.html?cat=cuisine"><img src="../assets/img/cours/mystere-sacre-des-epices.jpg" alt="" width="400" height="400" loading="lazy"><span class="cat-tile-ribbon">Cuisine &amp; épices</span></a>
+      <a class="cat-tile" href="catalogue.html?cat=leadership"><img src="../assets/img/cours/art-de-la-paix.jpg" alt="" width="400" height="400" loading="lazy"><span class="cat-tile-ribbon">Leadership &amp; paix</span></a>
+      <a class="cat-tile" href="catalogue.html?cat=habitat"><img src="../assets/img/cours/feng-shui.jpg" alt="" width="400" height="400" loading="lazy"><span class="cat-tile-ribbon">Habitat &amp; Feng Shui</span></a>
+      <a class="cat-tile" href="catalogue.html?cat=metiers-verts"><img src="../assets/img/cours/chauffeur-eco-responsable.jpg" alt="" width="400" height="400" loading="lazy"><span class="cat-tile-ribbon">Métiers verts</span></a>
+      <a class="cat-tile" href="catalogue.html?cat=inclusion"><img src="../assets/img/cours/therapie-art-handicap.jpg" alt="" width="400" height="400" loading="lazy"><span class="cat-tile-ribbon">Inclusion &amp; sport</span></a>
+      <a class="cat-tile" href="catalogue.html?cat=relations"><img src="../assets/img/cours/sexotherapie.jpg" alt="" width="400" height="400" loading="lazy"><span class="cat-tile-ribbon">Relations &amp; vie intime</span></a>
     </div>
   </div>
 </section>
@@ -156,95 +175,132 @@
   </div>
 </section>
 
-<section class="bg-surface">
+<section class="bg-botanical">
   <div class="wrap">
-    <div class="section-header">
+    <div class="section-header centered">
       <span class="eyebrow">Formations phares</span>
       <h2>Programmes certifiants les plus demandés</h2>
-      <p>Chaque programme est accrédité par l'AATHCI et délivré sous forme de certificat officiel BMT Green Academy.</p>
+      <p>Chaque programme est officiellement accrédité par l'AATHCI et délivré sous forme de certificat officiel BMT Green Academy.</p>
     </div>
-    <div class="grid-3">
+    <div class="grid-3 reveal-stagger">
 
-      <article class="formation-card">
-        <div class="formation-card-visual grad-green has-photo" style="background-image:url('../assets/img/programmes/art-de-la-paix-hero.jpg');background-image:-webkit-image-set(url('../assets/img/programmes/art-de-la-paix-hero.webp') type('image/webp'), url('../assets/img/programmes/art-de-la-paix-hero.jpg') type('image/jpeg'));background-image:image-set(url('../assets/img/programmes/art-de-la-paix-hero.webp') type('image/webp'), url('../assets/img/programmes/art-de-la-paix-hero.jpg') type('image/jpeg'))">
-          <span class="formation-card-badge">AATHCI-BMTGA-PROG-SVH-2025-CI-21</span>
+      <article class="course-card">
+        <div class="course-card-thumb">
+          <span class="course-price-pill">150 000 FCFA</span>
+          <picture><source srcset="../assets/img/cours/art-de-la-paix.webp" type="image/webp"><img src="../assets/img/cours/art-de-la-paix.jpg" alt="Basilique Notre-Dame de la Paix — L'Art de la Paix Coach Dignité" width="754" height="560" loading="lazy"></picture>
         </div>
-        <div class="formation-card-body">
+        <div class="course-olive-strip">
+          <img src="../assets/img/logo-216.webp" alt="" width="28" height="28" loading="lazy">
+          <span>AATHCI-BMTGA-PROG-SVH-2025-CI-21</span>
+        </div>
+        <div class="course-card-body">
+          <span class="course-card-cat">Coach Dignité · Paix</span>
           <h3 class="h4">L'Art de la Paix</h3>
-          <p>Savoir-vivre, politesse et élégance holistique. Former des coachs de vie capables de restaurer la dignité, la civilité et la paix sociale.</p>
-        </div>
-        <div class="formation-card-footer">
-          <span class="price">150 000 FCFA</span>
-          <a href="../programmes/art-de-la-paix.html" class="btn btn-primary btn-sm">Découvrir</a>
+          <p>Savoir-vivre, politesse et élégance holistique. Former des coachs capables de restaurer la dignité, la civilité et la paix sociale.</p>
+          <div class="course-card-foot">
+            <span class="meta">5 modules</span>
+            <a href="../programmes/art-de-la-paix.html">Découvrir &rsaquo;</a>
+          </div>
         </div>
       </article>
 
-      <article class="formation-card">
-        <div class="formation-card-visual grad-gold has-photo" style="background-image:url('../assets/img/programmes/art-de-limpact-hero.jpg');background-image:-webkit-image-set(url('../assets/img/programmes/art-de-limpact-hero.webp') type('image/webp'), url('../assets/img/programmes/art-de-limpact-hero.jpg') type('image/jpeg'));background-image:image-set(url('../assets/img/programmes/art-de-limpact-hero.webp') type('image/webp'), url('../assets/img/programmes/art-de-limpact-hero.jpg') type('image/jpeg'))">
-          <span class="formation-card-badge">AATHCI-BMTGA-PROG-IMPACT-2025-CI-43</span>
+      <article class="course-card">
+        <div class="course-card-thumb">
+          <span class="course-price-pill">150 000 FCFA</span>
+          <picture><source srcset="../assets/img/cours/art-de-limpact.webp" type="image/webp"><img src="../assets/img/cours/art-de-limpact.jpg" alt="Formation L'Art de l'Impact — Leadership et influence positive" width="800" height="459" loading="lazy"></picture>
         </div>
-        <div class="formation-card-body">
+        <div class="course-olive-strip">
+          <img src="../assets/img/logo-216.webp" alt="" width="28" height="28" loading="lazy">
+          <span>AATHCI-BMTGA-PROG-IMPACT-2025-CI-43</span>
+        </div>
+        <div class="course-card-body">
+          <span class="course-card-cat">Leadership · Influence</span>
           <h3 class="h4">L'Art de l'Impact</h3>
-          <p>Utiliser son influence pour créer un changement positif. Leadership, influence et responsabilité sociale.</p>
-        </div>
-        <div class="formation-card-footer">
-          <span class="price">150 000 FCFA</span>
-          <a href="../programmes/art-de-limpact.html" class="btn btn-primary btn-sm">Découvrir</a>
+          <p>Utiliser son influence pour créer un changement positif. Leadership, prise de parole, éthique et responsabilité sociale.</p>
+          <div class="course-card-foot">
+            <span class="meta">6 principes</span>
+            <a href="../programmes/art-de-limpact.html">Découvrir &rsaquo;</a>
+          </div>
         </div>
       </article>
 
-      <article class="formation-card">
-        <div class="formation-card-visual grad-green has-photo" style="background-image:url('../assets/img/programmes/sexotherapie-hero.jpg');background-image:-webkit-image-set(url('../assets/img/programmes/sexotherapie-hero.webp') type('image/webp'), url('../assets/img/programmes/sexotherapie-hero.jpg') type('image/jpeg'));background-image:image-set(url('../assets/img/programmes/sexotherapie-hero.webp') type('image/webp'), url('../assets/img/programmes/sexotherapie-hero.jpg') type('image/jpeg'))">
-          <span class="formation-card-badge">AATHCI-BMTGA-PROG-SVH-2025-CI-21</span>
+      <article class="course-card">
+        <div class="course-card-thumb">
+          <span class="course-price-pill">150 000 FCFA</span>
+          <picture><source srcset="../assets/img/cours/sexotherapie.webp" type="image/webp"><img src="../assets/img/cours/sexotherapie.jpg" alt="Formation Sexothérapie holistique — BMT Green Academy" width="704" height="491" loading="lazy"></picture>
         </div>
-        <div class="formation-card-body">
+        <div class="course-olive-strip">
+          <img src="../assets/img/logo-216.webp" alt="" width="28" height="28" loading="lazy">
+          <span>AATHCI-BMTGA-PROG-SVH-2025-CI-21</span>
+        </div>
+        <div class="course-card-body">
+          <span class="course-card-cat">Relations · Vie intime</span>
           <h3 class="h4">Sexothérapie</h3>
           <p>Comprendre, libérer, transformer l'intimité. Une approche holistique, symbolique et éducative de la sexualité consciente.</p>
-        </div>
-        <div class="formation-card-footer">
-          <span class="price">150 000 FCFA</span>
-          <a href="../programmes/sexotherapie.html" class="btn btn-primary btn-sm">Découvrir</a>
+          <div class="course-card-foot">
+            <span class="meta">6 unités</span>
+            <a href="../programmes/sexotherapie.html">Découvrir &rsaquo;</a>
+          </div>
         </div>
       </article>
 
-      <article class="formation-card">
-        <div class="formation-card-visual grad-gold has-photo" style="background-image:url('../assets/img/programmes/mystere-sacre-des-epices-hero.jpg');background-image:-webkit-image-set(url('../assets/img/programmes/mystere-sacre-des-epices-hero.webp') type('image/webp'), url('../assets/img/programmes/mystere-sacre-des-epices-hero.jpg') type('image/jpeg'));background-image:image-set(url('../assets/img/programmes/mystere-sacre-des-epices-hero.webp') type('image/webp'), url('../assets/img/programmes/mystere-sacre-des-epices-hero.jpg') type('image/jpeg'))">
-          <span class="formation-card-badge">AATHCI-BMTGA-PROG-EPI-2025-CI-10</span>
+      <article class="course-card">
+        <div class="course-card-thumb">
+          <span class="course-price-pill">150 000 FCFA</span>
+          <picture><source srcset="../assets/img/cours/mystere-sacre-des-epices.webp" type="image/webp"><img src="../assets/img/cours/mystere-sacre-des-epices.jpg" alt="Le Mystère Sacré des Épices et de la Cuisine Thérapeutique" width="1200" height="750" loading="lazy"></picture>
         </div>
-        <div class="formation-card-body">
+        <div class="course-olive-strip">
+          <img src="../assets/img/logo-216.webp" alt="" width="28" height="28" loading="lazy">
+          <span>AATHCI-BMTGA-PROG-EPI-2025-CI-10</span>
+        </div>
+        <div class="course-card-body">
+          <span class="course-card-cat">Cuisine thérapeutique</span>
           <h3 class="h4">Le Mystère Sacré des Épices</h3>
           <p>Un voyage initiatique dans l'univers sacré des épices : propriétés médicinales, vibratoires, émotionnelles et spirituelles.</p>
-        </div>
-        <div class="formation-card-footer">
-          <span class="price">150 000 FCFA</span>
-          <a href="../programmes/mystere-sacre-des-epices.html" class="btn btn-primary btn-sm">Découvrir</a>
+          <div class="course-card-foot">
+            <span class="meta">5 modules</span>
+            <a href="../programmes/mystere-sacre-des-epices.html">Découvrir &rsaquo;</a>
+          </div>
         </div>
       </article>
 
-      <article class="formation-card">
-        <div class="formation-card-visual grad-green has-photo" style="background-image:url('../assets/img/programmes/musicotherapie-hero.jpg');background-image:-webkit-image-set(url('../assets/img/programmes/musicotherapie-hero.webp') type('image/webp'), url('../assets/img/programmes/musicotherapie-hero.jpg') type('image/jpeg'));background-image:image-set(url('../assets/img/programmes/musicotherapie-hero.webp') type('image/webp'), url('../assets/img/programmes/musicotherapie-hero.jpg') type('image/jpeg'))">
-          <span class="formation-card-badge">Certificat officiel BMT Green Academy</span>
+      <article class="course-card">
+        <div class="course-card-thumb">
+          <span class="course-price-pill">150 000 FCFA</span>
+          <picture><source srcset="../assets/img/cours/musicotherapie.webp" type="image/webp"><img src="../assets/img/cours/musicotherapie.jpg" alt="Formation Musicothérapie — Sons et vibrations thérapeutiques" width="800" height="800" loading="lazy"></picture>
         </div>
-        <div class="formation-card-body">
+        <div class="course-olive-strip">
+          <img src="../assets/img/logo-216.webp" alt="" width="28" height="28" loading="lazy">
+          <span>Certificat officiel BMT Green Academy</span>
+        </div>
+        <div class="course-card-body">
+          <span class="course-card-cat">Arts-thérapies</span>
           <h3 class="h4">Musicothérapie</h3>
           <p>Utiliser la musique, les sons et les vibrations pour rétablir l'équilibre entre le corps, l'esprit et les émotions.</p>
-        </div>
-        <div class="formation-card-footer">
-          <span class="price">150 000 FCFA</span>
-          <a href="../programmes/musicotherapie.html" class="btn btn-primary btn-sm">Découvrir</a>
+          <div class="course-card-foot">
+            <span class="meta">10 modules</span>
+            <a href="../programmes/musicotherapie.html">Découvrir &rsaquo;</a>
+          </div>
         </div>
       </article>
 
-      <article class="formation-card">
-        <div class="formation-card-visual grad-gold has-photo" style="background-image:url('../assets/img/programmes/noblesse-du-coeur-hero.jpg');background-image:-webkit-image-set(url('../assets/img/programmes/noblesse-du-coeur-hero.webp') type('image/webp'), url('../assets/img/programmes/noblesse-du-coeur-hero.jpg') type('image/jpeg'));background-image:image-set(url('../assets/img/programmes/noblesse-du-coeur-hero.webp') type('image/webp'), url('../assets/img/programmes/noblesse-du-coeur-hero.jpg') type('image/jpeg'))">
-          <span class="formation-card-badge">Programmes accrédités AATHCI</span>
+      <article class="course-card">
+        <div class="course-card-thumb">
+          <span class="course-price-pill course-price-pill--green">Accrédité AATHCI</span>
+          <picture><source srcset="../assets/img/cours/noblesse-du-coeur.webp" type="image/webp"><img src="../assets/img/cours/noblesse-du-coeur.jpg" alt="Programme La Noblesse du Cœur — Paix sociale et dignité" width="1200" height="672" loading="lazy"></picture>
         </div>
-        <div class="formation-card-body">
+        <div class="course-olive-strip">
+          <img src="../assets/img/logo-216.webp" alt="" width="28" height="28" loading="lazy">
+          <span>Programmes accrédités AATHCI</span>
+        </div>
+        <div class="course-card-body">
+          <span class="course-card-cat">Citoyenneté · Éthique</span>
           <h3 class="h4">La Noblesse du Cœur</h3>
           <p>Citoyenneté consciente, paix sociale et dignité humaine — pour femmes, hommes et jeunes, avec l'ONG Lueur d'Espoir.</p>
-        </div>
-        <div class="formation-card-footer">
-          <a href="../programmes/noblesse-du-coeur.html" class="btn btn-primary btn-sm">Découvrir</a>
+          <div class="course-card-foot">
+            <span class="meta">Parcours complet</span>
+            <a href="../programmes/noblesse-du-coeur.html">Découvrir &rsaquo;</a>
+          </div>
         </div>
       </article>
 
@@ -252,335 +308,429 @@
   </div>
 </section>
 
-<section class="bg-ivory">
+<div class="kita-ribbon" aria-hidden="true"></div>
+<div class="bmt-teal-bar">
+  <h2 id="poles-band-title">Les 9 pôles de formation</h2>
+</div>
+<section class="bg-botanical" aria-labelledby="poles-band-title">
   <div class="wrap">
-    <div class="section-header">
-      <span class="eyebrow">Toutes les disciplines</span>
-      <h2>Les 9 pôles de formation</h2>
-      <p>Certaines disciplines sont disponibles immédiatement, d'autres arrivent prochainement.</p>
+    <div class="section-header centered">
+      <span class="eyebrow">Toutes les disciplines · Vert &amp; Nature</span>
+      <p>Chaque pôle rassemble nos formations disponibles immédiatement et les prochaines ouvertures, illustrées avec les visuels officiels de BMT Green Academy.</p>
     </div>
 
-    <div class="pole-block is-open">
+    <!-- PÔLE I : THÉRAPIES NATURELLES & ÉNERGÉTIQUES (Entièrement illustré) -->
+    <div id="pole-i" class="pole-block is-open">
       <div class="pole-block-head">
         <span class="pole-roman">I</span>
         <div>
           <h3>Thérapies naturelles &amp; énergétiques</h3>
-          <p>Reconnecter le corps à la nature par les pratiques ancestrales et vibratoires.</p>
+          <p>Reconnecter le corps et l'habitat à la nature par les plantes, les épices et les pratiques vibratoires.</p>
         </div>
       </div>
       <div class="pole-block-body">
-      <div class="tag-groups">
-        <span class="label">Disponible</span>
-        <div class="tag-list">
-          <span class="tag now">Lithothérapie</span>
-          <span class="tag now">Home Thérapie</span>
-          <span class="tag now">Médecine de l'Habitat</span>
-          <span class="tag now">Ayurveda &amp; Bien-être Holistique</span>
+        <span class="pole-status-bar pole-status-bar--now">Disponible maintenant</span>
+        <div class="pole-visual-grid">
+          <article class="pole-mini-card">
+            <a href="../programmes/mystere-sacre-des-epices.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">150 000 FCFA</span><picture><source srcset="../assets/img/cours/mystere-sacre-des-epices.webp" type="image/webp"><img src="../assets/img/cours/mystere-sacre-des-epices.jpg" alt="Mystère sacré des épices" width="1200" height="750" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Mystère Sacré des Épices</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../programmes/grounding-respiration-consciente.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/cours/grounding-respiration-consciente.webp" type="image/webp"><img src="../assets/img/cours/grounding-respiration-consciente.jpg" alt="Grounding et Respiration Consciente" width="800" height="533" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Grounding &amp; Respiration</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../programmes/feng-shui.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">10 modules</span><picture><source srcset="../assets/img/cours/feng-shui.webp" type="image/webp"><img src="../assets/img/cours/feng-shui.jpg" alt="Feng Shui et design biophilique" width="1200" height="670" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Feng Shui &amp; Biophilie</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../programmes/home-staging.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">7 modules</span><picture><source srcset="../assets/img/poles/medecine-habitat.webp" type="image/webp"><img src="../assets/img/poles/medecine-habitat.jpg" alt="Médecine de l'Habitat" width="464" height="480" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Médecine de l'Habitat</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../programmes/therapie-par-le-rire.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/cours/therapie-par-le-rire.webp" type="image/webp"><img src="../assets/img/cours/therapie-par-le-rire.jpg" alt="Gélothérapie — Thérapie par le rire" width="1200" height="670" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Gélothérapie (Rire)</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/cours/lithotherapie.webp" type="image/webp"><img src="../assets/img/cours/lithotherapie.jpg" alt="Lithothérapie — Pouvoir des pierres" width="800" height="533" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Lithothérapie</span></div>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/poles/home-therapie.webp" type="image/webp"><img src="../assets/img/poles/home-therapie.jpg" alt="Home Thérapie" width="480" height="480" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Home Thérapie</span></div>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/poles/epices-bols.webp" type="image/webp"><img src="../assets/img/poles/epices-bols.jpg" alt="Ayurveda et Bien-être Holistique" width="720" height="480" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Ayurveda &amp; Bien-être</span></div>
+          </article>
         </div>
-      </div>
-      <div class="detail-grid">
-        <div class="detail-card">
-          <h4 class="h5">Grounding (Ancrage à la Terre) &amp; Respiration Consciente</h4>
-          <p>Une approche holistique, accessible et profondément humaine pour retrouver l'équilibre intérieur : stabilité émotionnelle, régulation du système nerveux, équilibre énergétique et bien-être global du corps et de l'esprit. Associée au grounding, la respiration consciente permet d'apaiser le mental, de relâcher les tensions et de renforcer la présence corporelle. Cette formation s'appuie à la fois sur les savoirs ancestraux africains, les pratiques contemporaines de bien-être et les apports de la santé intégrative (Earthing).</p>
-          <div class="detail-meta">
-            <a href="../programmes/grounding-respiration-consciente.html" class="more-link">Voir la page complète →</a>
-          </div>
+
+        <span class="pole-status-bar pole-status-bar--soon">Disponible bientôt</span>
+        <div class="pole-visual-grid">
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge pole-mini-badge--soon">Bientôt</span><picture><source srcset="../assets/img/cours/aromatherapie.webp" type="image/webp"><img src="../assets/img/cours/aromatherapie.jpg" alt="Aromathérapie — Plantes et huiles essentielles" width="800" height="800" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Aromathérapie</span></div>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge pole-mini-badge--soon">Bientôt</span><picture><source srcset="../assets/img/cours/sylvotherapie.webp" type="image/webp"><img src="../assets/img/cours/sylvotherapie.jpg" alt="Sylvothérapie — Bain de forêt" width="800" height="533" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Sylvothérapie</span></div>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge pole-mini-badge--soon">Bientôt</span><picture><source srcset="../assets/img/cours/permaculture.webp" type="image/webp"><img src="../assets/img/cours/permaculture.jpg" alt="Permaculture et écologie vivante" width="800" height="533" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Permaculture</span></div>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge pole-mini-badge--soon">Bientôt</span><picture><source srcset="../assets/img/poles/chromotherapie.webp" type="image/webp"><img src="../assets/img/poles/chromotherapie.jpg" alt="Chromothérapie" width="720" height="480" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Chromothérapie</span></div>
+          </article>
         </div>
-      </div>
-      <div class="tag-groups">
-        <span class="label">Bientôt</span>
-        <div class="tag-list">
-          <span class="tag soon">Chromothérapie</span>
-          <span class="tag soon">Aromathérapie</span>
-          <span class="tag soon">Sylvothérapie</span>
-          <span class="tag soon">Permaculture</span>
-          <span class="tag soon">Feng Shui Style</span>
-          <span class="tag soon">Feng Shui Paysager</span>
-          <a href="../programmes/therapie-par-le-rire.html" class="tag soon">Gélothérapie</a>
-          <a href="../programmes/mystere-sacre-des-epices.html" class="tag soon">Mystère Sacré des Épices</a>
-        </div>
-      </div>
       </div>
     </div>
 
-    <div class="pole-block is-open">
+    <!-- PÔLE II : PSYCHOLOGIE & SCIENCES HUMAINES -->
+    <div id="pole-ii" class="pole-block is-open">
       <div class="pole-block-head">
         <span class="pole-roman">II</span>
         <div>
           <h3>Psychologie &amp; sciences humaines</h3>
-          <p>Comprendre les mécanismes humains pour mieux accompagner.</p>
+          <p>Comprendre les mécanismes humains pour mieux accompagner les individus, les familles et les communautés.</p>
         </div>
       </div>
       <div class="pole-block-body">
-      <div class="tag-groups">
-        <span class="label">Disponible</span>
-        <div class="tag-list">
-          <span class="tag now">Psychogénéalogie</span>
-          <span class="tag now">Sexothérapie</span>
-          <span class="tag now">Santé Mentale Enseignants</span>
-          <span class="tag now">Constellations Familiales</span>
-          <span class="tag now">Psychologie de l'Art</span>
-          <span class="tag now">Coach Familial et Conjugal</span>
-          <span class="tag now">Besoins Éducatifs Spéciaux</span>
-          <span class="tag now">Logologie</span>
+        <span class="pole-status-bar pole-status-bar--now">Disciplines phares &amp; disponibles</span>
+        <div class="pole-visual-grid">
+          <article class="pole-mini-card">
+            <a href="../programmes/sexotherapie.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">150 000 FCFA</span><picture><source srcset="../assets/img/cours/sexotherapie.webp" type="image/webp"><img src="../assets/img/cours/sexotherapie.jpg" alt="Sexothérapie holistique" width="704" height="491" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Sexothérapie</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../programmes/profilage-criminel.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">6 modules</span><picture><source srcset="../assets/img/cours/profilage-criminel.webp" type="image/webp"><img src="../assets/img/cours/profilage-criminel.jpg" alt="Profilage Criminel — Analyse comportementale" width="800" height="533" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Profilage Criminel</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/poles/psychogenealogie.webp" type="image/webp"><img src="../assets/img/poles/psychogenealogie.jpg" alt="Psychogénéalogie" width="480" height="480" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Psychogénéalogie</span></div>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/poles/constellations-familiales.webp" type="image/webp"><img src="../assets/img/poles/constellations-familiales.jpg" alt="Constellations Familiales" width="720" height="480" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Constellations Familiales</span></div>
+          </article>
         </div>
-      </div>
-      <div class="detail-grid">
-        <div class="detail-card">
-          <h4 class="h5">Profilage Criminel — Analyse comportementale</h4>
-          <p>Formation certifiante d'initiation à l'analyse comportementale, à visée éducative et préventive. Ce programme propose une compréhension des mécanismes humains à l'origine des comportements déviants ou toxiques, afin de renforcer la prévention sociale, la responsabilité éthique et le discernement comportemental. Il s'inscrit dans une approche éducative et psychosociale, sans vocation judiciaire ni spécialisation en criminologie opérationnelle.</p>
-          <div class="detail-meta">
-            <a href="../programmes/profilage-criminel.html" class="more-link">Voir la page complète →</a>
+        <div class="tag-groups">
+          <span class="label">Autres disponibles</span>
+          <div class="tag-list">
+            <span class="tag now">Santé Mentale Enseignants</span>
+            <span class="tag now">Psychologie de l'Art</span>
+            <span class="tag now">Coach Familial et Conjugal</span>
+            <span class="tag now">Besoins Éducatifs Spéciaux</span>
+            <span class="tag now">Logologie</span>
+          </div>
+          <span class="label">Bientôt</span>
+          <div class="tag-list">
+            <span class="tag soon">Psychologie de l'Enfant</span>
+            <span class="tag soon">Traitement des Dépendances &amp; Toxicomanie</span>
+            <span class="tag soon">Prévention du Suicide &amp; Comportements Violents</span>
           </div>
         </div>
       </div>
-      <div class="tag-groups">
-        <span class="label">Bientôt</span>
-        <div class="tag-list">
-          <span class="tag soon">Psychologie de l'Enfant</span>
-          <span class="tag soon">Traitement des Dépendances &amp; Toxicomanie</span>
-          <span class="tag soon">Prévention du Suicide &amp; Comportements Violents</span>
-        </div>
-      </div>
-      </div>
     </div>
 
-    <div class="pole-block is-open">
+    <!-- PÔLE III : COACHING & DÉVELOPPEMENT PERSONNEL -->
+    <div id="pole-iii" class="pole-block is-open">
       <div class="pole-block-head">
         <span class="pole-roman">III</span>
         <div>
           <h3>Coaching &amp; développement personnel</h3>
-          <p>Former des coachs conscients, éthiques et opérationnels.</p>
+          <p>Former des coachs conscients, éthiques et opérationnels au service de la dignité et de l'impact.</p>
         </div>
       </div>
       <div class="pole-block-body">
-      <div class="tag-groups">
-        <span class="label">Disponible</span>
-        <div class="tag-list">
-          <span class="tag now">Coach Santé et Bien-être</span>
-          <span class="tag now">Coach en Nutrition</span>
-          <span class="tag now">Leadership Éducation</span>
-          <span class="tag now">Intelligence Émotionnelle</span>
-          <span class="tag now">Gestion Positive</span>
-          <span class="tag now">Spécialiste Anti-Tabac</span>
-          <span class="tag now">Design Humain</span>
-          <span class="tag now">Coach de Vie et Expert en Dignité</span>
-          <a href="../programmes/art-de-limpact.html" class="tag now">L'Art de l'Impact</a>
+        <span class="pole-status-bar pole-status-bar--now">Disciplines phares &amp; disponibles</span>
+        <div class="pole-visual-grid">
+          <article class="pole-mini-card">
+            <a href="../programmes/art-de-la-paix.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">150 000 FCFA</span><picture><source srcset="../assets/img/cours/art-de-la-paix.webp" type="image/webp"><img src="../assets/img/cours/art-de-la-paix.jpg" alt="Coach Dignité — L'Art de la Paix" width="754" height="560" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Coach Dignité · Paix</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../programmes/art-de-limpact.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">150 000 FCFA</span><picture><source srcset="../assets/img/cours/art-de-limpact.webp" type="image/webp"><img src="../assets/img/cours/art-de-limpact.jpg" alt="L'Art de l'Impact" width="800" height="459" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>L'Art de l'Impact</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/poles/coach-sante.webp" type="image/webp"><img src="../assets/img/poles/coach-sante.jpg" alt="Coach Santé et Bien-être" width="720" height="403" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Coach Santé &amp; Bien-être</span></div>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/poles/intelligence-emotionnelle.webp" type="image/webp"><img src="../assets/img/poles/intelligence-emotionnelle.jpg" alt="Intelligence Émotionnelle" width="720" height="403" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Intelligence Émotionnelle</span></div>
+          </article>
         </div>
-        <span class="label">Bientôt</span>
-        <div class="tag-list">
-          <span class="tag soon">Coaching et Mentorat</span>
-          <span class="tag soon">Coach on Life – Programme G.R.A.I.N</span>
+        <div class="tag-groups">
+          <span class="label">Autres disponibles</span>
+          <div class="tag-list">
+            <span class="tag now">Coach en Nutrition</span>
+            <span class="tag now">Leadership Éducation</span>
+            <span class="tag now">Gestion Positive</span>
+            <span class="tag now">Spécialiste Anti-Tabac</span>
+            <span class="tag now">Design Humain</span>
+            <a href="../programmes/energie-creatrice-prosperite.html" class="tag now">L'Énergie Créatrice &amp; Prospérité</a>
+          </div>
+          <span class="label">Bientôt</span>
+          <div class="tag-list">
+            <span class="tag soon">Coaching et Mentorat</span>
+            <span class="tag soon">Coach on Life – Programme G.R.A.I.N</span>
+          </div>
         </div>
-      </div>
       </div>
     </div>
 
+    <!-- PÔLE IV : ÉDUCATION, CRÉATIVITÉ & ART-THÉRAPIE -->
     <div id="pole-iv" class="pole-block is-open">
       <div class="pole-block-head">
         <span class="pole-roman">IV</span>
         <div>
           <h3>Éducation, créativité &amp; art-thérapie</h3>
-          <p>L'art et la pédagogie créative au service de l'enfance et de l'inclusion.</p>
+          <p>L'art, la musique, la danse et la pédagogie créative au service de l'enfance, des adultes et de l'inclusion.</p>
         </div>
       </div>
       <div class="pole-block-body">
-      <div class="detail-grid">
-        <div class="detail-card">
-          <h4 class="h5">Thérapie par l'Art — Adultes</h4>
-          <p>L'art comme espace d'expression et d'accompagnement pour les adultes, au sein du Pôle IV de BMT Green Academy. Ateliers créatifs (peinture, modelage, travail du bois) menés en groupe, illustrés par nos sessions en images sur la page du programme.</p>
-          <div class="detail-meta">
-            <a href="../programmes/therapie-par-lart-adultes.html" class="more-link">Voir la page complète →</a>
+        <span class="pole-status-bar pole-status-bar--now">Programmes disponibles</span>
+        <div class="pole-visual-grid">
+          <article class="pole-mini-card">
+            <a href="../programmes/musicotherapie.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">150 000 FCFA</span><picture><source srcset="../assets/img/cours/musicotherapie.webp" type="image/webp"><img src="../assets/img/cours/musicotherapie.jpg" alt="Musicothérapie" width="800" height="800" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Musicothérapie</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../programmes/art-therapie-danse.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">5 modules</span><picture><source srcset="../assets/img/cours/art-therapie-danse.webp" type="image/webp"><img src="../assets/img/cours/art-therapie-danse.jpg" alt="Art-thérapie par la danse" width="1200" height="670" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Art-thérapie par la Danse</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../programmes/rap-ivoire-therapie.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">6 modules</span><picture><source srcset="../assets/img/cours/rap-ivoire-therapie.webp" type="image/webp"><img src="../assets/img/cours/rap-ivoire-therapie.jpg" alt="Rap Ivoire Thérapie" width="600" height="432" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Rap Ivoire Thérapie</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../programmes/maquillage-fx.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/maquillage-fx-1.webp" type="image/webp"><img src="../assets/img/maquillage-fx-1.jpg" alt="Maquillage Artistique et FX" width="900" height="600" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Maquillage Artistique &amp; FX</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../programmes/therapie-par-lart-adultes.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/cours/therapie-art-adultes.webp" type="image/webp"><img src="../assets/img/cours/therapie-art-adultes.jpg" alt="Thérapie par l'Art — Adultes" width="800" height="320" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Thérapie par l'Art — Adultes</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../programmes/therapie-par-lart-enfants.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/cours/therapie-art-enfants.webp" type="image/webp"><img src="../assets/img/cours/therapie-art-enfants.jpg" alt="Thérapie par l'Art — Enfants" width="800" height="533" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Thérapie par l'Art — Enfants</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../programmes/therapie-par-lart-handicap.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">Inclusif</span><picture><source srcset="../assets/img/cours/therapie-art-handicap.webp" type="image/webp"><img src="../assets/img/cours/therapie-art-handicap.jpg" alt="Thérapie par l'Art — Handicap" width="800" height="533" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Thérapie par l'Art — Handicap</span></div>
+            </a>
+          </article>
+        </div>
+        <div class="tag-groups">
+          <span class="label">Bientôt</span>
+          <div class="tag-list">
+            <span class="tag soon">Musique et Autisme</span>
+            <span class="tag soon">Multiculturalisme</span>
+            <span class="tag soon">Protection de l'Enfance</span>
+            <span class="tag soon">Pédagogie Créative</span>
+            <span class="tag soon">Leadership Collaboration</span>
+            <span class="tag soon">Accompagnateur Jeûne</span>
+            <span class="tag soon">Co-Art — Art Thérapie Contemporaine</span>
           </div>
         </div>
-        <div class="detail-card">
-          <h4 class="h5">Thérapie par l'Art — Enfants</h4>
-          <p>Éco-art thérapie : des ateliers créatifs qui relient l'expression artistique des enfants à leur environnement naturel, dans une démarche à la fois thérapeutique et écologique, complétés par des activités de vacances. Mené en partenariat avec l'AATHCI, avec Kassy Stéphanie comme Ambassadeur Junior du programme.</p>
-          <div class="detail-meta">
-            <a href="../programmes/therapie-par-lart-enfants.html" class="more-link">Voir la page complète →</a>
-          </div>
-        </div>
-        <div class="detail-card">
-          <h4 class="h5">Thérapie par l'Art — Handicap</h4>
-          <p>Un accompagnement par l'art pour les personnes en situation de handicap, en résonance avec BMT Inclusive et le Pôle VIII — Sport, handicap &amp; performance.</p>
-          <div class="detail-meta">
-            <a href="../programmes/therapie-par-lart-handicap.html" class="more-link">Voir la page complète →</a>
-          </div>
-        </div>
-        <div class="detail-card">
-          <h4 class="h5">Maquillage Artistique, FX &amp; Créativité Jeunesse</h4>
-          <p>Formation animée par Sié Lasme Sira Midid, praticienne reconnue du maquillage artistique et FX, lauréate du Prix Alassane Ouattara du Jeune Entrepreneur Émergent 2024.</p>
-          <div class="detail-meta">
-            <a href="../programmes/maquillage-fx.html" class="more-link">Voir la page complète →</a>
-          </div>
-        </div>
-        <div class="detail-card">
-          <h4 class="h5">Rap Ivoire Thérapie</h4>
-          <p>Un atelier d'art-thérapie par le rap et le slam, alliant musicothérapie et culture urbaine, porté par une équipe pédagogique dédiée.</p>
-          <div class="detail-meta">
-            <a href="../programmes/rap-ivoire-therapie.html" class="more-link">Voir la page complète →</a>
-          </div>
-        </div>
-      </div>
-      <div class="tag-groups">
-        <span class="label">Bientôt</span>
-        <div class="tag-list">
-          <span class="tag soon">Musique et Autisme</span>
-          <span class="tag soon">Multiculturalisme</span>
-          <span class="tag soon">Protection de l'Enfance</span>
-          <span class="tag soon">Pédagogie Créative</span>
-          <span class="tag soon">Art / Éducation / Enfance</span>
-          <span class="tag soon">Leadership Collaboration</span>
-          <span class="tag soon">Accompagnateur Jeûne</span>
-          <span class="tag soon">Musicothérapie</span>
-          <span class="tag soon">Co-Art — Art Thérapie Contemporaine</span>
-        </div>
-      </div>
       </div>
     </div>
 
-    <div class="pole-block is-open">
+    <!-- PÔLE V : ENVIRONNEMENT, NUMÉRIQUE RESPONSABLE & DÉVELOPPEMENT DURABLE -->
+    <div id="pole-v" class="pole-block is-open">
       <div class="pole-block-head">
         <span class="pole-roman">V</span>
         <div>
           <h3>Environnement, numérique responsable &amp; développement durable</h3>
-          <p>Former des acteurs conscients de la crise écologique et du numérique responsable.</p>
+          <p>Former des acteurs verts face à la crise écologique, à la transition urbaine et au numérique responsable.</p>
         </div>
       </div>
       <div class="pole-block-body">
-      <div class="tag-groups">
-        <span class="label">Disponible</span>
-        <div class="tag-list">
-          <span class="tag now">Coach Green Life</span>
-          <span class="tag now">Coach Crise Écologique</span>
-          <span class="tag now">Bien-être Numérique et Détox Digital</span>
-          <span class="tag now">Spécialiste Automatisation</span>
-          <span class="tag now">Design Humain</span>
-          <span class="tag now">Leadership Développement Durable</span>
-          <span class="tag now">Bien-être Numérique</span>
+        <span class="pole-status-bar pole-status-bar--now">Métiers verts &amp; transition écologique</span>
+        <div class="pole-visual-grid">
+          <article class="pole-mini-card">
+            <a href="../programmes/chauffeur-eco-responsable.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">9 modules</span><picture><source srcset="../assets/img/cours/chauffeur-eco-responsable.webp" type="image/webp"><img src="../assets/img/cours/chauffeur-eco-responsable.jpg" alt="Chauffeur professionnel éco-responsable" width="1200" height="670" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Chauffeur Éco-Responsable</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/poles/coach-green-life.webp" type="image/webp"><img src="../assets/img/poles/coach-green-life.jpg" alt="Coach Green Life" width="300" height="200" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Coach Green Life</span></div>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge">Disponible</span><picture><source srcset="../assets/img/poles/coach-crise-eco.webp" type="image/webp"><img src="../assets/img/poles/coach-crise-eco.jpg" alt="Coach Crise Écologique" width="720" height="480" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Coach Crise Écologique</span></div>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge pole-mini-badge--soon">Bientôt</span><picture><source srcset="../assets/img/poles/agriculture-urbaine.webp" type="image/webp"><img src="../assets/img/poles/agriculture-urbaine.jpg" alt="Agriculture Urbaine" width="720" height="480" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Agriculture Urbaine</span></div>
+          </article>
         </div>
-        <span class="label">Bientôt</span>
-        <div class="tag-list">
-          <span class="tag soon">Agriculture Urbaine</span>
-          <span class="tag soon">Home Staging</span>
-          <span class="tag soon">Nettoyage Professionnel</span>
+        <div class="tag-groups">
+          <span class="label">Disponible</span>
+          <div class="tag-list">
+            <span class="tag now">Bien-être Numérique et Détox Digital</span>
+            <span class="tag now">Spécialiste Automatisation</span>
+            <span class="tag now">Leadership Développement Durable</span>
+            <a href="../programmes/home-staging.html" class="tag now">Home Staging</a>
+          </div>
+          <span class="label">Bientôt</span>
+          <div class="tag-list">
+            <span class="tag soon">Nettoyage Professionnel</span>
+          </div>
         </div>
-      </div>
       </div>
     </div>
 
-    <div class="pole-block is-open">
+    <!-- PÔLE VI : LANGUES, CULTURES & PATRIMOINES IVOIRIENS -->
+    <div id="pole-vi" class="pole-block is-open">
       <div class="pole-block-head">
         <span class="pole-roman">VI</span>
         <div>
           <h3>Langues, cultures &amp; patrimoines ivoiriens</h3>
-          <p>Transmettre les héritages linguistiques et symboliques de la Côte d'Ivoire.</p>
+          <p>Transmettre les héritages linguistiques, les contes et le symbolisme sacré de la Côte d'Ivoire.</p>
         </div>
       </div>
       <div class="pole-block-body">
-      <div class="tag-groups">
-        <span class="label">Bientôt</span>
-        <div class="tag-list">
-          <span class="tag soon">Langues Ethniques Ivoiriennes</span>
-          <span class="tag soon">Contes et Symbolisme Africains</span>
+        <span class="pole-status-bar pole-status-bar--soon">Patrimoine ivoirien · Ouverture prochaine</span>
+        <div class="pole-visual-grid">
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge pole-mini-badge--soon">Bientôt</span><picture><source srcset="../assets/img/poles/langues-ivoiriennes.webp" type="image/webp"><img src="../assets/img/poles/langues-ivoiriennes.jpg" alt="Langues Ethniques Ivoiriennes" width="320" height="480" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Langues Ethniques Ivoiriennes</span></div>
+          </article>
+          <article class="pole-mini-card">
+            <div class="pole-mini-thumb"><span class="pole-mini-badge pole-mini-badge--soon">Bientôt</span><picture><source srcset="../assets/img/poles/contes-africains.webp" type="image/webp"><img src="../assets/img/poles/contes-africains.jpg" alt="Contes et Symbolisme Africains" width="720" height="403" loading="lazy"></picture></div>
+            <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Contes &amp; Symbolisme Africains</span></div>
+          </article>
         </div>
-      </div>
       </div>
     </div>
 
-    <div class="pole-block is-open">
+    <!-- PÔLE VII : ÉTHIQUE, CITOYENNETÉ & HUMANISME AFRICAIN -->
+    <div id="pole-vii" class="pole-block is-open">
       <div class="pole-block-head">
         <span class="pole-roman">VII</span>
         <div>
           <h3>Éthique, citoyenneté &amp; humanisme africain</h3>
-          <p>Protection des abus et promotion de la dignité humaine.</p>
+          <p>Protection contre les abus et promotion active de la dignité humaine.</p>
         </div>
       </div>
       <div class="pole-block-body">
-      <div class="tag-groups">
-        <span class="label">Programme</span>
-        <div class="tag-list">
-          <span class="tag soon">Protection des Abus et Promotion de la Dignité Humaine</span>
+        <div class="pole-visual-grid">
+          <article class="pole-mini-card">
+            <a href="../programmes/noblesse-du-coeur.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">Programme</span><picture><source srcset="../assets/img/cours/noblesse-du-coeur.webp" type="image/webp"><img src="../assets/img/cours/noblesse-du-coeur.jpg" alt="Protection des Abus et Promotion de la Dignité Humaine" width="1200" height="672" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Protection &amp; Dignité Humaine</span></div>
+            </a>
+          </article>
         </div>
-      </div>
       </div>
     </div>
 
-    <div class="pole-block is-open">
+    <!-- PÔLE VIII : SPORT, HANDICAP & PERFORMANCE -->
+    <div id="pole-viii" class="pole-block is-open">
       <div class="pole-block-head">
         <span class="pole-roman">VIII</span>
         <div>
           <h3>Sport, handicap &amp; performance</h3>
-          <p>En partenariat avec la Fédération Ivoirienne de Roll Ball (FIRBALL).</p>
+          <p>En partenariat avec la Fédération Ivoirienne de Roll Ball (FIRBALL) — BMT Inclusive.</p>
         </div>
       </div>
       <div class="pole-block-body">
-      <div class="tag-groups">
-        <span class="label">Programme</span>
-        <div class="tag-list">
-          <span class="tag now">BMT Inclusive — Sport-Études</span>
+        <span class="pole-status-bar pole-status-bar--now">BMT Inclusive — Sport-Études</span>
+        <div class="pole-visual-grid">
+          <article class="pole-mini-card">
+            <a href="../inclusive/roll-ball-enfants.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">FIRBALL</span><picture><source srcset="../assets/img/roll-ball-enfants-1.webp" type="image/webp"><img src="../assets/img/roll-ball-enfants-1.jpg" alt="Roll Ball Enfants" width="800" height="533" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Roll Ball Enfants</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../inclusive/roll-ball-femmes.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">FIRBALL</span><picture><source srcset="../assets/img/roll-ball-femmes-1.webp" type="image/webp"><img src="../assets/img/roll-ball-femmes-1.jpg" alt="Roll Ball Femmes" width="800" height="533" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Roll Ball Femmes</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../inclusive/roll-ball-hommes.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">FIRBALL</span><picture><source srcset="../assets/img/roll-ball-hommes-1.webp" type="image/webp"><img src="../assets/img/roll-ball-hommes-1.jpg" alt="Roll Ball Hommes" width="800" height="533" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Roll Ball Hommes</span></div>
+            </a>
+          </article>
+          <article class="pole-mini-card">
+            <a href="../inclusive/roll-ball-handi.html">
+              <div class="pole-mini-thumb"><span class="pole-mini-badge">Parasport</span><picture><source srcset="../assets/img/roll-ball-handi-1.webp" type="image/webp"><img src="../assets/img/roll-ball-handi-1.jpg" alt="Handi Roll Ball" width="800" height="533" loading="lazy"></picture></div>
+              <div class="pole-mini-strip"><img src="../assets/img/logo-216.webp" alt="" width="22" height="22" loading="lazy"><span>Handi Roll Ball</span></div>
+            </a>
+          </article>
         </div>
-      </div>
-      <div class="detail-grid">
-        <div class="detail-card">
-          <h4 class="h5">Roll Ball Enfants</h4>
-          <p>BMT Green Academy est la première académie agréée par la FIRBALL pour la formation, l'accompagnement et l'insertion des pratiquants du Roll Ball. Ce volet s'adresse aux enfants, dans la même dynamique de performance sportive, développement personnel et formations certifiantes.</p>
-          <div class="detail-meta">
-            <a href="../inclusive/roll-ball-enfants.html" class="more-link">Voir la page complète →</a>
-          </div>
-        </div>
-        <div class="detail-card">
-          <h4 class="h5">Roll Ball Femmes</h4>
-          <p>Le même partenariat FIRBALL, décliné pour les femmes : performance sportive, développement personnel et formations certifiantes, dans une discipline inclusive ouverte à tous.</p>
-          <div class="detail-meta">
-            <a href="../inclusive/roll-ball-femmes.html" class="more-link">Voir la page complète →</a>
-          </div>
-        </div>
-        <div class="detail-card">
-          <h4 class="h5">Roll Ball Hommes</h4>
-          <p>Le volet masculin du programme Roll Ball, porté par BMT Green Academy et la FIRBALL, avec la même ambition de formation, d'accompagnement et d'insertion professionnelle des rôleurs.</p>
-          <div class="detail-meta">
-            <a href="../inclusive/roll-ball-hommes.html" class="more-link">Voir la page complète →</a>
-          </div>
-        </div>
-        <div class="detail-card">
-          <h4 class="h5">Handi Roll Ball</h4>
-          <p>Le volet du programme Roll Ball dédié aux personnes en situation de handicap, avec un encadrement adapté et la même ambition de formation, de performance et d'insertion professionnelle.</p>
-          <div class="detail-meta">
-            <a href="../inclusive/roll-ball-handi.html" class="more-link">Voir la page complète →</a>
-          </div>
-        </div>
-      </div>
-      <a href="../inclusive/sport-etudes.html" class="pole-link">Découvrir le pôle Sport-Études →</a>
+        <a href="../inclusive/sport-etudes.html" class="pole-link">Découvrir le pôle Sport-Études &rsaquo;</a>
       </div>
     </div>
 
-    <div class="pole-block is-open">
+    <!-- PÔLE IX : LEADERSHIP & GOUVERNANCE DURABLE -->
+    <div id="pole-ix" class="pole-block is-open">
       <div class="pole-block-head">
         <span class="pole-roman">IX</span>
         <div>
           <h3>Leadership &amp; gouvernance durable</h3>
-          <p>Un leadership décliné sur les 17 Objectifs de Développement Durable (ODD).</p>
+          <p>Un leadership vert décliné sur les 17 Objectifs de Développement Durable (ODD).</p>
         </div>
       </div>
       <div class="pole-block-body">
-      <div class="tag-groups">
-        <span class="label">Thématiques</span>
-        <div class="tag-list">
-          <span class="tag now">Leadership pour l'accès à l'eau, l'hygiène et la dignité environnementale</span>
-          <span class="tag now">Leadership pour une dignité économique et la fin de la pauvreté</span>
-          <span class="tag now">Leadership pour la souveraineté alimentaire et la justice nourricière</span>
-          <span class="tag now">Leadership pour la santé holistique et les droits au bien-être</span>
-          <span class="tag now">Leadership pour une éducation transformationnelle et équitable</span>
-          <span class="tag now">Leadership pour le travail éthique</span>
-          <span class="tag now">Leadership pour des villes vivables, inclusives et résilientes</span>
-          <span class="tag now">Leadership pour la sobriété, la circularité et la conscience écologique</span>
-          <span class="tag now">Leadership pour la paix, la justice et les institutions éthiques</span>
-          <span class="tag now">Leadership pour la régénération de la nature et des écosystèmes</span>
-          <span class="tag now">Leadership climatique pour une planète vivante</span>
+        <div class="tag-groups">
+          <span class="label">17 ODD</span>
+          <div class="tag-list">
+            <span class="tag now">Leadership pour l'accès à l'eau, l'hygiène et la dignité environnementale</span>
+            <span class="tag now">Leadership pour une dignité économique et la fin de la pauvreté</span>
+            <span class="tag now">Leadership pour la souveraineté alimentaire et la justice nourricière</span>
+            <span class="tag now">Leadership pour la santé holistique et les droits au bien-être</span>
+            <span class="tag now">Leadership pour une éducation transformationnelle et équitable</span>
+            <span class="tag now">Leadership pour le travail éthique</span>
+            <span class="tag now">Leadership pour des villes vivables, inclusives et résilientes</span>
+            <span class="tag now">Leadership pour la sobriété, la circularité et la conscience écologique</span>
+            <span class="tag now">Leadership pour la paix, la justice et les institutions éthiques</span>
+            <span class="tag now">Leadership pour la régénération de la nature et des écosystèmes</span>
+            <span class="tag now">Leadership climatique pour une planète vivante</span>
+          </div>
         </div>
-      </div>
-      <a href="../engagement/objectifs-developpement-durable.html" class="pole-link">Découvrir nos 17 Objectifs de Développement Durable →</a>
+        <a href="../engagement/objectifs-developpement-durable.html" class="pole-link">Découvrir nos 17 Objectifs de Développement Durable &rsaquo;</a>
       </div>
     </div>
 

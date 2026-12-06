@@ -16,7 +16,7 @@
    ⚠ Incrémentez CACHE_VERSION à chaque déploiement qui modifie la
    liste PRECACHE ou pour forcer une purge complète.
    ========================================================== */
-const CACHE_VERSION = 'v7';
+const CACHE_VERSION = 'v14';
 const PAGES = `bmt-pages-${CACHE_VERSION}`;
 const ASSETS = `bmt-assets-${CACHE_VERSION}`;
 const MEDIA = `bmt-media-${CACHE_VERSION}`;
@@ -80,14 +80,7 @@ async function networkFirst(event, cacheName, fallbackUrl) {
   }
 }
 
-async function staleWhileRevalidate(event) {
-  const { request } = event;
-  const cached = await caches.match(request);
-  const network = fetch(request)
-    .then(res => { event.waitUntil(put(ASSETS, request, res.clone())); return res; })
-    .catch(() => cached);
-  return cached || network;
-}
+// staleWhileRevalidate conservé si besoin ultérieur ; networkFirst garantit l'affichage immédiat des mises à jour CSS/JS/SVG.
 
 async function cacheFirst(event) {
   const { request } = event;
@@ -109,11 +102,9 @@ self.addEventListener('fetch', (event) => {
 
   if (req.mode === 'navigate') {
     event.respondWith(networkFirst(event, PAGES, new URL('offline.html', self.registration.scope).href));
-  } else if (/\.json$/i.test(path)) {
+  } else if (/\.(json|css|js|svg)$/i.test(path)) {
     event.respondWith(networkFirst(event, ASSETS));
-  } else if (/\.(css|js)$/i.test(path)) {
-    event.respondWith(staleWhileRevalidate(event));
-  } else if (/\.(png|jpe?g|webp|avif|svg|gif|ico|woff2?|ttf)$/i.test(path)) {
+  } else if (/\.(png|jpe?g|webp|avif|gif|ico|woff2?|ttf)$/i.test(path)) {
     event.respondWith(cacheFirst(event));
   }
 });

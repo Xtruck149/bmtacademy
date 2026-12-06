@@ -1,13 +1,108 @@
 {
-  "_lisezmoi": "Données d'exemple/placeholder pour la carte interactive de a-propos.html. Remplacez 'etudiants' par les chiffres réels de l'Académie ; 'x'/'y' positionnent le point dans le viewBox 0 0 640 440 du SVG #diaspora-map.",
+  "_lisezmoi": "Données indicatives de la carte communautaire de a-propos.html. Remplacez 'etudiants' par les chiffres réels de l'Académie ; 'x'/'y' positionnent chaque pôle sur le viewBox 0 0 760 560 du SVG #diaspora-map.",
   "points": [
-    { "id": "abidjan", "pays": "Côte d'Ivoire", "ville": "Abidjan (siège)", "etudiants": 240, "x": 330, "y": 210, "placeholder": true },
-    { "id": "dakar", "pays": "Sénégal", "ville": "Dakar", "etudiants": 55, "x": 275, "y": 170, "placeholder": true },
-    { "id": "abuja", "pays": "Nigéria", "ville": "Abuja", "etudiants": 80, "x": 400, "y": 220, "placeholder": true },
-    { "id": "yaounde", "pays": "Cameroun", "ville": "Yaoundé", "etudiants": 45, "x": 400, "y": 270, "placeholder": true },
-    { "id": "kinshasa", "pays": "RD Congo", "ville": "Kinshasa", "etudiants": 60, "x": 420, "y": 330, "placeholder": true },
-    { "id": "casablanca", "pays": "Maroc", "ville": "Casablanca", "etudiants": 35, "x": 320, "y": 70, "placeholder": true },
-    { "id": "paris", "pays": "France (diaspora)", "ville": "Paris", "etudiants": 70, "x": 60, "y": 70, "placeholder": true },
-    { "id": "montreal", "pays": "Canada (diaspora)", "ville": "Montréal", "etudiants": 30, "x": 90, "y": 360, "placeholder": true }
+    {
+      "id": "abidjan",
+      "pays": "Côte d'Ivoire",
+      "ville": "Abidjan (siège)",
+      "region": "Afrique de l'Ouest · Siège mondial",
+      "etudiants": 240,
+      "x": 343.9,
+      "y": 254.9,
+      "placeholder": true,
+      "hub": true
+    },
+    {
+      "id": "dakar",
+      "pays": "Sénégal",
+      "ville": "Dakar",
+      "region": "Afrique de l'Ouest",
+      "etudiants": 55,
+      "x": 258.6,
+      "y": 193.9,
+      "placeholder": true
+    },
+    {
+      "id": "casablanca",
+      "pays": "Maroc",
+      "ville": "Casablanca",
+      "region": "Afrique du Nord",
+      "etudiants": 35,
+      "x": 321.2,
+      "y": 70.9,
+      "placeholder": true
+    },
+    {
+      "id": "abuja",
+      "pays": "Nigéria",
+      "ville": "Abuja",
+      "region": "Afrique de l'Ouest",
+      "etudiants": 80,
+      "x": 417.1,
+      "y": 230.6,
+      "placeholder": true
+    },
+    {
+      "id": "yaounde",
+      "pays": "Cameroun",
+      "ville": "Yaoundé",
+      "region": "Afrique Centrale",
+      "etudiants": 45,
+      "x": 442.7,
+      "y": 264.5,
+      "placeholder": true
+    },
+    {
+      "id": "kinshasa",
+      "pays": "RD Congo",
+      "ville": "Kinshasa",
+      "region": "Afrique Centrale",
+      "etudiants": 60,
+      "x": 466.9,
+      "y": 317.9,
+      "placeholder": true
+    },
+    {
+      "id": "nairobi",
+      "pays": "Kenya",
+      "ville": "Nairobi",
+      "region": "Afrique de l'Est",
+      "etudiants": 28,
+      "x": 603.7,
+      "y": 298.2,
+      "placeholder": true
+    },
+    {
+      "id": "johannesburg",
+      "pays": "Afrique du Sud",
+      "ville": "Johannesburg",
+      "region": "Afrique Australe",
+      "etudiants": 24,
+      "x": 547.8,
+      "y": 460.6,
+      "placeholder": true
+    },
+    {
+      "id": "paris",
+      "pays": "France (diaspora)",
+      "ville": "Paris & Europe",
+      "region": "Diaspora européenne",
+      "etudiants": 70,
+      "x": 118.0,
+      "y": 98.0,
+      "diaspora": true,
+      "placeholder": true
+    },
+    {
+      "id": "montreal",
+      "pays": "Canada (diaspora)",
+      "ville": "Montréal & Amérique",
+      "region": "Diaspora nord-américaine",
+      "etudiants": 30,
+      "x": 88.0,
+      "y": 292.0,
+      "diaspora": true,
+      "placeholder": true
+    }
   ]
 }

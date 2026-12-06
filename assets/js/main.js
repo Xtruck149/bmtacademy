@@ -135,20 +135,19 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  /* ---- Accordion (FAQ, etc.) ---- */
-  document.querySelectorAll('.accordion-trigger').forEach(trigger => {
-    trigger.setAttribute('aria-expanded', 'false');
+  /* ---- Accordion (FAQ & modules style Instruire) ---- */
+  document.querySelectorAll('.accordion-trigger, .ins-acc-trigger').forEach(trigger => {
+    const item = trigger.closest('.accordion-item, .ins-acc-item');
+    const body = item ? item.querySelector('.accordion-body, .ins-acc-body') : null;
+    if (!item || !body) return;
+    const initialOpen = item.classList.contains('is-open');
+    trigger.setAttribute('aria-expanded', String(initialOpen));
+    if (initialOpen) body.style.maxHeight = body.scrollHeight + 'px';
     trigger.addEventListener('click', () => {
-      const item = trigger.closest('.accordion-item');
-      const body = item.querySelector('.accordion-body');
       const isOpen = item.classList.contains('is-open');
       item.classList.toggle('is-open');
       trigger.setAttribute('aria-expanded', String(!isOpen));
-      if (!isOpen) {
-        body.style.maxHeight = body.scrollHeight + 'px';
-      } else {
-        body.style.maxHeight = '0';
-      }
+      body.style.maxHeight = !isOpen ? body.scrollHeight + 'px' : '0';
     });
   });
 
@@ -182,7 +181,7 @@ document.addEventListener('DOMContentLoaded', () => {
   autoReveal.forEach(el => el.classList.add('reveal-stagger'));
 
   const soloReveal = document.querySelectorAll(
-    '.section-header, .about-grid, .founder-card, .hero-quote, .accred-badge, .notice-box, .pole-block-head, .quote-block, .split-layout, .form-grid, .contact-split'
+    '.section-header, .about-grid, .founder-card, .hero-quote, .accred-badge, .notice-box, .quote-block, .split-layout, .form-grid, .contact-split'
   );
   soloReveal.forEach(el => el.classList.add('reveal'));
 

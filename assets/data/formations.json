@@ -41,7 +41,8 @@
       "statut": "disponible",
       "page": "../programmes/musicotherapie.html",
       "bestseller": true,
-      "couverture": "assets/img/formations/musicotherapie-couverture"
+      "couverture": "assets/img/formations/musicotherapie-couverture",
+      "illustration": "assets/img/cours/musicotherapie"
     },
     {
       "id": "rap-ivoire-therapie",
@@ -52,7 +53,8 @@
       "statut": "disponible",
       "page": "../programmes/rap-ivoire-therapie.html",
       "couverture": "assets/img/formations/rap-therapie-couverture",
-      "modules": 6
+      "modules": 6,
+      "illustration": "assets/img/cours/rap-ivoire-therapie"
     },
     {
       "id": "therapie-par-le-rire",
@@ -61,7 +63,8 @@
       "resume": "Gélothérapie : le rire au service du mieux-être.",
       "prix_fcfa": null,
       "statut": "disponible",
-      "page": "../programmes/therapie-par-le-rire.html"
+      "page": "../programmes/therapie-par-le-rire.html",
+      "illustration": "assets/img/cours/therapie-par-le-rire"
     },
     {
       "id": "therapie-art-adultes",
@@ -70,7 +73,8 @@
       "resume": "Créer pour se libérer, se recentrer et avancer.",
       "prix_fcfa": null,
       "statut": "disponible",
-      "page": "../programmes/therapie-par-lart-adultes.html"
+      "page": "../programmes/therapie-par-lart-adultes.html",
+      "illustration": "assets/img/cours/therapie-art-adultes"
     },
     {
       "id": "therapie-art-enfants",
@@ -79,7 +83,8 @@
       "resume": "Ateliers créatifs adaptés au développement de l'enfant.",
       "prix_fcfa": null,
       "statut": "disponible",
-      "page": "../programmes/therapie-par-lart-enfants.html"
+      "page": "../programmes/therapie-par-lart-enfants.html",
+      "illustration": "assets/img/cours/therapie-art-enfants"
     },
     {
       "id": "therapie-art-handicap",
@@ -88,7 +93,8 @@
       "resume": "Art-thérapie inclusive pour les personnes en situation de handicap.",
       "prix_fcfa": null,
       "statut": "disponible",
-      "page": "../programmes/therapie-par-lart-handicap.html"
+      "page": "../programmes/therapie-par-lart-handicap.html",
+      "illustration": "assets/img/cours/therapie-art-handicap"
     },
     {
       "id": "art-therapie-danse",
@@ -124,7 +130,8 @@
           "image": "assets/img/documents/danse-guide",
           "pages": 120
         }
-      ]
+      ],
+      "illustration": "assets/img/cours/art-therapie-danse"
     },
     {
       "id": "maquillage-fx",
@@ -133,7 +140,8 @@
       "resume": "Effets spéciaux et ateliers de maquillage inclusifs.",
       "prix_fcfa": null,
       "statut": "disponible",
-      "page": "../programmes/maquillage-fx.html"
+      "page": "../programmes/maquillage-fx.html",
+      "illustration": "assets/img/maquillage-fx-1"
     },
     {
       "id": "feng-shui",
@@ -187,7 +195,8 @@
           "image": "assets/img/documents/feng-shui-corrige",
           "pages": 27
         }
-      ]
+      ],
+      "illustration": "assets/img/cours/feng-shui"
     },
     {
       "id": "home-staging",
@@ -231,7 +240,8 @@
           "image": "assets/img/documents/home-staging-manuel",
           "pages": 232
         }
-      ]
+      ],
+      "illustration": "assets/img/cours/home-staging"
     },
     {
       "id": "energie-creatrice",
@@ -265,7 +275,8 @@
           "image": "assets/img/documents/energie-creatrice",
           "pages": 45
         }
-      ]
+      ],
+      "illustration": "assets/img/cours/energie-creatrice-prosperite"
     },
     {
       "id": "mystere-sacre-des-epices",
@@ -282,7 +293,8 @@
           "titre": "Carnet de pratique personnelle et d'exploration sensorielle",
           "image": "assets/img/documents/epices-carnet"
         }
-      ]
+      ],
+      "illustration": "assets/img/cours/mystere-sacre-des-epices"
     },
     {
       "id": "art-de-la-paix",
@@ -293,7 +305,8 @@
       "statut": "disponible",
       "page": "../programmes/art-de-la-paix.html",
       "bestseller": true,
-      "couverture": "assets/img/documents/paix-guide-dignite"
+      "couverture": "assets/img/documents/paix-guide-dignite",
+      "illustration": "assets/img/cours/art-de-la-paix"
     },
     {
       "id": "art-de-limpact",
@@ -304,7 +317,8 @@
       "statut": "disponible",
       "page": "../programmes/art-de-limpact.html",
       "bestseller": true,
-      "couverture": "assets/img/documents/impact-cours"
+      "couverture": "assets/img/documents/impact-cours",
+      "illustration": "assets/img/cours/art-de-limpact"
     },
     {
       "id": "profilage-criminel",
@@ -313,7 +327,8 @@
       "resume": "Comprendre les comportements pour mieux prévenir.",
       "prix_fcfa": null,
       "statut": "disponible",
-      "page": "../programmes/profilage-criminel.html"
+      "page": "../programmes/profilage-criminel.html",
+      "illustration": "assets/img/cours/profilage-criminel"
     },
     {
       "id": "grounding",
@@ -322,7 +337,8 @@
       "resume": "S'ancrer par la respiration et le corps.",
       "prix_fcfa": null,
       "statut": "disponible",
-      "page": "../programmes/grounding-respiration-consciente.html"
+      "page": "../programmes/grounding-respiration-consciente.html",
+      "illustration": "assets/img/cours/grounding-respiration-consciente"
     },
     {
       "id": "chauffeur-eco",
@@ -368,7 +384,8 @@
           "image": "assets/img/documents/chauffeur-guide",
           "pages": 61
         }
-      ]
+      ],
+      "illustration": "assets/img/cours/chauffeur-eco-responsable"
     },
     {
       "id": "sport-etudes",
@@ -377,7 +394,8 @@
       "resume": "Programme sportif inclusif (FIRBALL).",
       "prix_fcfa": null,
       "statut": "disponible",
-      "page": "../inclusive/sport-etudes.html"
+      "page": "../inclusive/sport-etudes.html",
+      "illustration": "assets/img/roll-ball-team"
     },
     {
       "id": "sexotherapie",
@@ -387,7 +405,8 @@
       "prix_fcfa": 150000,
       "statut": "disponible",
       "page": "../programmes/sexotherapie.html",
-      "couverture": "assets/img/documents/sexo-initiation-manuel"
+      "couverture": "assets/img/documents/sexo-initiation-manuel",
+      "illustration": "assets/img/cours/sexotherapie"
     }
   ]
 }
